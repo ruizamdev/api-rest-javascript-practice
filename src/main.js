@@ -4,14 +4,20 @@ async function getTrendingMoviesPreview() {
 
   const movies = data.results;
   console.log({ data, movies });
-  // movies.forEach(movie => {
-  //   const movieContainer = document.createElement('div');
-  //   movieContainer.classList.add('movie-container');
+  movies.forEach(movie => {
+    const trendingPreviewMovieContainer = document.querySelector('#trendingPreview .trendingPreview-movieList');
 
-  //   const movieImg = document.createElement('img');
-  //   movieImg.classList.add('movie-img');
-  //   movieImg.setAttribute('alt', movie.title);
-  // })
+    const movieContainer = document.createElement('div');
+    movieContainer.classList.add('movie-container');
+
+    const movieImg = document.createElement('img');
+    movieImg.classList.add('movie-img');
+    movieImg.setAttribute('alt', movie.title);
+    movieImg.setAttribute('src', 'https://image.tmdb.org/t/p/w342' + movie.poster_path);
+
+    movieContainer.appendChild(movieImg);
+    trendingPreviewMovieContainer.appendChild(movieContainer);
+  });
 };
 
 getTrendingMoviesPreview();
