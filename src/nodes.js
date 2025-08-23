@@ -1,27 +1,24 @@
-// Sections
+// Header nodes
 const headerSection = document.querySelector('#header');
-const trendingPreviewSection = document.querySelector('#trendingPreview');
-const categoriesPreviewSection = document.querySelector('#categoriesPreview');
-const genericSection = document.querySelector('#genericList');
-const movieDetailSection = document.querySelector('#movieDetail');
-
-// Lists & Containers
-const searchForm = document.querySelector('#searchForm');
-const trendingMoviesPreviewList = document.querySelector('.trendingPreview-movieList');
-const categoriesPreviewList = document.querySelector('.categoriesPreview-list');
-const movieDetailCategoriesList = document.querySelector('#movieDetail .categories-list');
-const relatedMoviesContainer = document.querySelector('.relatedMovies-scrollContainer');
-
-// Elements
+const backwardArrow = document.querySelector('.header-arrow');
 const headerTitle = document.querySelector('.header-title');
-const arrowBtn = document.querySelector('.header-arrow');
-const headerCategoryTitle = document.querySelector('.header-title--categoryView');
+const headerTitleCategoryView = document.querySelector('.header-title .header-title--categoryView');
+const searchForm = document.querySelector('#searchForm');
 
-const searchFormInput = document.querySelector('#searchForm input');
-const searchFormBtn = document.querySelector('#searchBtn');
+// Trending section nodes
+const trendingSection = document.querySelector('#trendingPreview');
+const trendingPreviewHeader = document.querySelector('.trendingPreview-header');
+const trendingPreviewMovieList = document.querySelector('.trendingPreview-movieList');
+const trendingMovieContainer = document.querySelector('.movie-container');
+const trendingMovieImg = document.querySelector('.movie-img');
 
-const trendingBtn = document.querySelector('.trendingPreview-btn');
+// Categories section
+const categoriesSection = document.querySelector('#categoriesPreview');
+const categoriesPreviewList = document.querySelector('.categoriesPreview-list');
+const categoryContainer = document.querySelector('.category-container');
+const categoryTitle = document.querySelector('.category-title');
 
-const movieDetailTitle = document.querySelector('.movieDetail-title');
-const movieDetailDescription = document.querySelector('.movieDetail-description');
-const movieDetailScore = document.querySelector('.movieDetail-score');
+// Generic list section
+const genericList = document.querySelector('#genericList');
+const listMovieContainer = document.querySelector('.movie-container');
+const listMovieImg = document.querySelector('.movie-img');
