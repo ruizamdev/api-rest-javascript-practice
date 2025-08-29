@@ -18,7 +18,10 @@ async function getTrendingMoviesPreview() {
   const { data } = await api('trending/movie/day');
 
   const movies = data.results;
-  console.log({ data, movies });
+  // console.log({ data, movies });
+
+  trendingPreviewMovieList.innerHTML = "";
+
   movies.forEach(movie => {
     const trendingPreviewMovieContainer = document.querySelector('#trendingPreview .trendingPreview-movieList');
 
@@ -41,7 +44,9 @@ async function getCategoriesPreview() {
   const { data } = await api('genre/movie/list');
 
   const categories = data.genres;
-  console.log({ data, categories });
+  // console.log({ data, categories });
+
+  categoriesPreviewList.innerHTML = "";
   categories.forEach(category => {
     const previewCategoriesContainer = document.querySelector('#categoriesPreview .categoriesPreview-list');
 
